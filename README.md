@@ -1,4 +1,4 @@
-# Rice Species Classification — Lecturer Solution
+# Rice Species Classification — Solution
 
 Binary classifier distinguishing **Arborio** vs **Jasmine** rice varieties using morphological and shape features.
 
